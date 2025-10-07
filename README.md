@@ -263,10 +263,8 @@ Open to discussing design trade-offs and extending this into a production-grade 
 ## Screenshots
 
 ### Console Output
-![Console Output](https://via.placeholder.com/800x400.png?text=Console+Output+Example)
+![Console Output](![Console Output](https://raw.githubusercontent.com/mehtadarshak/FocusTracker/main/screenshots/tracker.png))
 
-### Analytics Report
-![Analytics](https://via.placeholder.com/800x400.png?text=Analytics+Report+Example)
 
 ---
 
